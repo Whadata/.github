@@ -1,6 +1,6 @@
 # Whadata
 The Clinical Intelligence Platform for Modern Healthcare.
-Whadata helps physicians transcribe encounters in real-time, build structured patient records, and automate claims management — from point of care to payment.
+Whadata helps physicians transcribe encounters in real-time, build structured patient records, and automate claims management, from point of care to payment.
 Our Products:
 
 Whadata Scribe — Real-time AI medical transcription with multilingual recognition and specialty-specific templates
