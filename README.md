@@ -11,4 +11,4 @@ HIPAA & HITECH Compliant
 
 GDPR Compliant
 
-🔗 whadata.com
+🔗 [whadata.com](https://whadata.com)
